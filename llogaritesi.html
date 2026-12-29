@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Llogaritësi - Deri n'Prishtinë</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Deri n'Prishtinë</a>
+    <nav>
+      <a href="index.html">Kerret</a>
+      <a href="llogaritesi.html" class="aktiv">Llogaritësi</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="llogaritesi">
+    <h1>Sa del kerri deri në Prishtinë?</h1>
+
+    <div class="dy-kolona">
+      <form id="forma">
+        <label>Prej nga vjen kerri
+          <select id="prejardhja"><option>Gjermania</option><option>Korea</option></select>
+        </label>
+        <label>Çmimi i kerrit (€)
+          <input id="cmimi" type="number" min="0" step="100" value="15000">
+        </label>
+        <label>Transporti deri në kufi (€)
+          <input id="transporti" type="number" min="0" step="50">
+        </label>
+        <p>Transporti është vlerë shembull. Shkruaje ofertën që ta jep transportuesi.</p>
+      </form>
+      <div id="rezultati" aria-live="polite"></div>
+    </div>
+
+    <section class="rregullat">
+      <h2>Qysh llogaritet</h2>
+      <ul>
+        <li><strong>Vlera doganore</strong> është çmimi plus transporti deri në kufi.</li>
+        <li><strong>Dogana</strong> për Korenë është 10% e vlerës doganore. Për Gjermaninë hiqet prej 1 janarit 2027, nëse kerri ka dëshmi që ka qenë i regjistruar në BE.</li>
+        <li><strong>Akciza</strong> prej 1 janarit 2027: 400 € deri në vlerën 10.000 €, plus 10% për pjesën 10.000 deri 30.000 €, plus 20% për pjesën mbi 30.000 €.</li>
+        <li><strong>TVSH</strong> është 18% e vlerës, doganës dhe akcizës bashkë.</li>
+        <li>Kerri s'guxon me qenë ma i vjetër se 10 vjet.</li>
+        <li>Hibridet dhe elektriket mund të kenë rregulla tjera, prandaj s'llogariten këtu.</li>
+      </ul>
+      <p>Llogaritja është e përafërt. Shumën e saktë e cakton Dogana e Kosovës. Burimet, dhjetor 2026: <a href="https://www.urgjent.com/kalkulatori-i-importit/">Urgjent</a>, <a href="https://www.tirfaxnews.org/2026/12/kosova-heq-doganen-veturat-e-perdorura/">Tirfax News</a>, <a href="https://zeri.info/ekonomia/sa-do-te-kushtoje-importimi-i-veturave-pas-ndryshimeve-te-reja/">Zëri</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projekt studentor nga <a href="https://ensarrudi.github.io">Ensar Rudi</a>. Kerret dhe çmimet janë shembuj, nuk janë në shitje.</p>
+    <a href="fotot.html">Fotot</a>
+  </footer>
+
+  <script src="te-dhenat.js"></script>
+  <script src="llogaritesi.js"></script>
+</body>
+</html>

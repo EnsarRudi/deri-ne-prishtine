@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Deri n'Prishtinë</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Deri n'Prishtinë</a>
+    <nav>
+      <a href="index.html">Kerret</a>
+      <a href="llogaritesi.html">Llogaritësi</a>
+      <a href="admin.html" class="aktiv">Admin</a>
+    </nav>
+  </header>
+
+  <main class="admin">
+    <h1>Admin</h1>
+    <p class="shenim">Ndryshimet ruhen vetëm në këtë browser (localStorage), se faqja s'ka server.</p>
+
+    <div class="dy-kolona">
+      <form id="forma">
+        <h2 id="titulli">Shto kerr</h2>
+        <label>Marka <input name="marka" required maxlength="30"></label>
+        <label>Modeli <input name="modeli" required maxlength="40"></label>
+        <div class="dyshe">
+          <label>Viti <input name="viti" type="number" required></label>
+          <label>Kilometrat <input name="km" type="number" min="0" required></label>
+        </div>
+        <div class="dyshe">
+          <label>Karburanti
+            <select name="karburanti"><option>Benzinë</option><option>Naftë</option></select>
+          </label>
+          <label>Motori (cc) <input name="cc" type="number" min="600" max="8000" required></label>
+        </div>
+        <div class="dyshe">
+          <label>Çmimi në Gjermani (€) <input name="gjermani" type="number" min="1" required></label>
+          <label>Çmimi në Kore (€) <input name="kore" type="number" min="1" required></label>
+        </div>
+        <label>Përshkrimi <textarea name="pershkrimi" rows="3" maxlength="400"></textarea></label>
+        <label>Foto <input name="foto" type="file" accept="image/*"></label>
+        <div class="butonat">
+          <button class="butoni">Ruaje</button>
+          <button class="butoni i-zbehte" type="button" id="anulo" hidden>Anulo</button>
+        </div>
+        <p id="mesazhi" role="status"></p>
+      </form>
+
+      <section>
+        <h2>Kerret</h2>
+        <ul id="lista-admin"></ul>
+        <button class="butoni i-zbehte" type="button" id="rikthe">Ktheji kerret e para</button>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Projekt studentor nga <a href="https://ensarrudi.github.io">Ensar Rudi</a>. Kerret dhe çmimet janë shembuj, nuk janë në shitje.</p>
+    <a href="fotot.html">Fotot</a>
+  </footer>
+
+  <script src="te-dhenat.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deri n'Prishtinë - Gjermani a Kore?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Deri n'Prishtinë</a>
+    <nav>
+      <a href="index.html" class="aktiv">Kerret</a>
+      <a href="llogaritesi.html">Llogaritësi</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <section class="hyrja">
+    <div class="hyrja-teksti">
+      <h1>Audi, BMW a Mercedes: ku del ma lirë, Gjermani a Kore?</h1>
+      <p>I njëjti model, dy çmime deri në Prishtinë, me transport, doganë, akcizë dhe TVSH.</p>
+    </div>
+    <img src="foto/a3.jpg" alt="Audi A3 e bardhë">
+  </section>
+
+  <main>
+    <form id="filtrat">
+      <h2>Gjeje kerrin</h2>
+      <label>Marka
+        <select id="marka"><option value="">Të gjitha</option></select>
+      </label>
+      <label>Modeli
+        <select id="modeli"><option value="">Të gjitha</option></select>
+      </label>
+      <label>Karburanti
+        <select id="karburanti">
+          <option value="">Të gjitha</option>
+          <option>Benzinë</option>
+          <option>Naftë</option>
+        </select>
+      </label>
+      <label>Prej vitit
+        <select id="viti"><option value="">Të gjitha</option></select>
+      </label>
+      <label>Çmimi deri në
+        <select id="cmimi">
+          <option value="">Pa limit</option>
+          <option value="20000">20.000 €</option>
+          <option value="30000">30.000 €</option>
+          <option value="40000">40.000 €</option>
+          <option value="60000">60.000 €</option>
+        </select>
+      </label>
+      <label>Kilometra deri në
+        <select id="km">
+          <option value="">Pa limit</option>
+          <option value="20000">20.000 km</option>
+          <option value="70000">70.000 km</option>
+          <option value="100000">100.000 km</option>
+        </select>
+      </label>
+      <button class="butoni">Kërko</button>
+    </form>
+
+    <div id="markat" role="group" aria-label="Markat"></div>
+
+    <div class="mbi-listen">
+      <div id="vendet" role="group" aria-label="Ku del ma lirë">
+        <button type="button" data-vendi="" aria-pressed="true">Krejt</button>
+        <button type="button" data-vendi="Gjermania" aria-pressed="false">Ma lirë në Gjermani</button>
+        <button type="button" data-vendi="Korea" aria-pressed="false">Ma lirë në Kore</button>
+      </div>
+      <label>Rendit
+        <select id="rendi">
+          <option value="lire">Ma të lirat</option>
+          <option value="dallimi">Dallimi ma i madh</option>
+          <option value="reja">Ma të rejat</option>
+          <option value="km">Ma pak kilometra</option>
+        </select>
+      </label>
+    </div>
+
+    <p id="numri" aria-live="polite"></p>
+    <div id="lista"></div>
+
+    <section class="dallimi">
+      <h2>Provoje me kerrin tand</h2>
+      <p>E gjete një kerr në të dy vendet? Shkruaji çmimet edhe shiko cili del ma lirë deri në Prishtinë.</p>
+      <div class="dy-kolona">
+        <article class="gjermania">
+          <h3>Nga Gjermania</h3>
+          <p>Vjen me rrugë. Prej 1 janarit 2027 s'ka doganë, nëse kerri ka dëshmi që ka qenë i regjistruar në BE.</p>
+          <label>Çmimi në Gjermani (€)
+            <input id="ne-gjermani" type="number" min="1" step="500" value="21000">
+          </label>
+          <div id="del-gjermania"></div>
+        </article>
+        <article class="korea">
+          <h3>Nga Korea</h3>
+          <p>Vjen me anije, prandaj transporti është ma i shtrenjtë. Dogana 10% paguhet.</p>
+          <label>Çmimi në Kore (€)
+            <input id="ne-kore" type="number" min="1" step="500" value="16000">
+          </label>
+          <div id="del-korea"></div>
+        </article>
+      </div>
+      <p id="kursimi" aria-live="polite"></p>
+    </section>
+
+    <section class="hapat">
+      <h2>Qysh me e ble</h2>
+      <ol>
+        <li>
+          <h3>Zgjidhe modelin</h3>
+          <p>Krahaso çmimin deri në Prishtinë edhe shiko cili vend del ma lirë.</p>
+          <a href="#filtrat">Gjeje kerrin</a>
+        </li>
+        <li>
+          <h3>Kontrolloje</h3>
+          <p>Kërko historinë e servisit, kilometrat dhe raportin e aksidenteve para se me pagu.</p>
+        </li>
+        <li>
+          <h3>Sille deri këtu</h3>
+          <p>Prej Gjermanisë vjen me rrugë. Prej Koresë vjen me anije deri në Durrës, pastaj me rrugë.</p>
+        </li>
+        <li>
+          <h3>Doganoje</h3>
+          <p>Paguaj doganën, akcizën dhe TVSH-në, pastaj regjistroje me targa të Kosovës.</p>
+          <a href="llogaritesi.html">Llogarit taksat</a>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projekt studentor nga <a href="https://ensarrudi.github.io">Ensar Rudi</a>. Kerret dhe çmimet janë shembuj, nuk janë në shitje.</p>
+    <a href="fotot.html">Fotot</a>
+  </footer>
+
+  <script src="te-dhenat.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
